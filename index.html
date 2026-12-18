@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>UrbanGrind – Fresh-roasted coffee, ready before your train</title>
+    <meta
+      name="description"
+      content="UrbanGrind roasts small batches daily. Filter by roast, order ahead and pick up in minutes."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#coffee">Skip to coffee</a>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#top">UrbanGrind</a>
+        <nav aria-label="Main">
+          <a href="#coffee">Coffee</a>
+          <a href="#stores">Stores</a>
+          <a href="#order">Order ahead</a>
+        </nav>
+        <button
+          class="cart"
+          id="cart"
+          type="button"
+          aria-label="Bag, 0 items"
+          aria-haspopup="dialog"
+          aria-controls="cart-dialog"
+        >
+          Bag (<span id="count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-shell" aria-labelledby="hero-title">
+        <div class="wrap hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Good coffee. On your way.</p>
+            <h1 id="hero-title">
+              Fresh roast,<br />
+              <em>before your train.</em>
+            </h1>
+            <p>
+              Small-batch coffee, roasted every morning and ground to order.
+              Choose your beans, pick a store, and keep your day moving.
+            </p>
+            <div class="cta">
+              <a class="btn" href="#coffee">Shop the roast</a>
+              <a class="btn ghost" href="#stores">Find a store</a>
+            </div>
+            <ul class="facts">
+              <li>
+                <b>Roasted daily</b>
+                Every bag shows its roast date.
+              </li>
+              <li>
+                <b>Pickup in 5 minutes</b>
+                Order ahead and skip the queue.
+              </li>
+              <li>
+                <b>Free shipping over UGX 170,000</b>
+                Whole bean or ground to order.
+              </li>
+            </ul>
+          </div>
+          <aside class="hero-note" aria-label="Our coffee promise">
+            <span class="hero-note-mark" aria-hidden="true">UG</span>
+            <p class="eyebrow">Made for the in-between</p>
+            <h2>Better mornings<br />start here.</h2>
+            <p>Thoughtful sourcing. Fresh roasts. A cup that fits your route.</p>
+            <span class="hero-note-rule" aria-hidden="true"></span>
+            <b>Roasted fresh, served fast.</b>
+          </aside>
+        </div>
+      </section>
+
+      <section id="coffee" aria-labelledby="coffee-h">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Find your everyday favorite</p>
+              <h2 id="coffee-h">Coffee for the commute</h2>
+            </div>
+            <p>
+              Six small-batch roasts, made to meet you wherever the day is headed.
+            </p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter by roast">
+            <button type="button" data-roast="all" aria-pressed="true">All</button>
+            <button type="button" data-roast="light" aria-pressed="false">
+              Light
+            </button>
+            <button type="button" data-roast="medium" aria-pressed="false">
+              Medium
+            </button>
+            <button type="button" data-roast="dark" aria-pressed="false">
+              Dark
+            </button>
+          </div>
+          <ul class="grid" id="grid">
+            <li
+              class="card"
+              data-roast="light"
+              data-name="Rooftop Light"
+              data-price="67000"
+            >
+              <h3>Rooftop Light</h3>
+              <div class="roast" aria-label="Roast level 1 of 5">
+                <i class="on"></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <span>Light</span>
+              </div>
+              <p>Jasmine, lemon zest and green tea. Bright and clean.</p>
+              <div class="buy">
+                <span class="price">UGX 67,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+            <li
+              class="card"
+              data-roast="light"
+              data-name="Dawn Patrol"
+              data-price="71000"
+            >
+              <h3>Dawn Patrol</h3>
+              <div class="roast" aria-label="Roast level 2 of 5">
+                <i class="on"></i>
+                <i class="on"></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <span>Light</span>
+              </div>
+              <p>Peach, honey and a gentle floral finish.</p>
+              <div class="buy">
+                <span class="price">UGX 71,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+            <li
+              class="card"
+              data-roast="medium"
+              data-name="Transit Blend"
+              data-price="63000"
+            >
+              <h3>Transit Blend</h3>
+              <div class="roast" aria-label="Roast level 3 of 5">
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i></i>
+                <i></i>
+                <span>Medium</span>
+              </div>
+              <p>
+                Milk chocolate, toasted almond and caramel. Our everyday cup.
+              </p>
+              <div class="buy">
+                <span class="price">UGX 63,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+            <li
+              class="card"
+              data-roast="medium"
+              data-name="Side Street Single Origin"
+              data-price="79000"
+            >
+              <h3>Side Street Single Origin</h3>
+              <div class="roast" aria-label="Roast level 3 of 5">
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i></i>
+                <i></i>
+                <span>Medium</span>
+              </div>
+              <p>Red apple, cocoa and brown sugar from one Colombian farm.</p>
+              <div class="buy">
+                <span class="price">UGX 79,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+            <li
+              class="card"
+              data-roast="dark"
+              data-name="Night Shift"
+              data-price="63000"
+            >
+              <h3>Night Shift</h3>
+              <div class="roast" aria-label="Roast level 4 of 5">
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i></i>
+                <span>Dark</span>
+              </div>
+              <p>Dark chocolate, molasses and a smoky edge. Strong with milk.</p>
+              <div class="buy">
+                <span class="price">UGX 63,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+            <li
+              class="card"
+              data-roast="dark"
+              data-name="Basement Espresso"
+              data-price="75000"
+            >
+              <h3>Basement Espresso</h3>
+              <div class="roast" aria-label="Roast level 5 of 5">
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <i class="on"></i>
+                <span>Dark</span>
+              </div>
+              <p>
+                Bittersweet cocoa and roasted nuts. Built for espresso machines.
+              </p>
+              <div class="buy">
+                <span class="price">UGX 75,000</span>
+                <button class="btn add" type="button">Add to bag</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="stores" aria-labelledby="stores-h">
+        <div class="wrap">
+          <h2 id="stores-h">Find a store</h2>
+          <p>Open 6:00 to 20:00 every day. Order ahead at any location.</p>
+          <div class="stores">
+            <div>
+              <b>Central Station</b>
+              Platform level, Gate 4
+            </div>
+            <div>
+              <b>Market Street</b>
+              112 Market Street
+            </div>
+            <div>
+              <b>Riverside</b>
+              8 Canal Walk
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="order" class="band" aria-labelledby="order-h">
+        <div class="wrap">
+          <p class="eyebrow">Your next coffee is close</p>
+          <h2 id="order-h">Order now, collect in five minutes.</h2>
+          <p>
+            Choose a pickup spot and preview your bag. This demo does not take
+            payment or send an order.
+          </p>
+          <button class="btn" id="order-cta" type="button">
+            Build your demo order
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">© 2026 UrbanGrind. All rights reserved.</div>
+    </footer>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow">UrbanGrind bag</p>
+          <h2 id="cart-title">Your coffee</h2>
+        </div>
+        <button class="dialog-close" id="close-cart" type="button">Close</button>
+      </div>
+      <p class="demo-notice">
+        Demo checkout only. No payment is taken and no order is sent.
+      </p>
+      <p class="cart-empty" id="cart-empty">
+        Your bag is empty. Add a fresh roast to get started.
+      </p>
+      <ul class="cart-items" id="cart-items" aria-label="Items in your bag"></ul>
+      <div class="cart-total" id="cart-total" hidden>
+        <span>Subtotal</span>
+        <strong id="subtotal">UGX 0</strong>
+      </div>
+      <form id="checkout-form" hidden>
+        <label for="pickup-store">Choose a pickup store</label>
+        <select id="pickup-store" name="store" required>
+          <option value="">Select a store</option>
+          <option>Central Station</option>
+          <option>Market Street</option>
+          <option>Riverside</option>
+        </select>
+        <button class="btn" type="submit">Simulate checkout</button>
+      </form>
+      <p
+        class="checkout-confirmation"
+        id="checkout-confirmation"
+        role="status"
+        aria-live="polite"
+        hidden
+      ></p>
+      <a class="continue-link" id="continue-shopping" href="#coffee">
+        Continue shopping
+      </a>
+    </dialog>
+
+    <div class="dock">
+      <button class="btn" id="dock-cart" type="button">
+        View bag (<span id="dock-count">0</span>)
+      </button>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
